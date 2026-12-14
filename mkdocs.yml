@@ -1,0 +1,8 @@
+site_name: 开源技术文档
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 关于本项目: about.md
+  - 使用指南: guide.md
+  - API参考: api.md
